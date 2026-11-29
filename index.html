@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <!-- Step 12: Viewport Meta Tag -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>ENG0018 Computer Laboratory</title>
@@ -37,9 +36,15 @@
     <style>
         .mySlides {display:none;}
     </style>
+
+    <!-- FIX: Allow text inside <pre> tags to wrap to the next line -->
+    <style>
+        pre {
+            white-space: pre-wrap;
+        }
+    </style>
 </head>
 
-<!-- Step 15: Body background color and margin -->
 <body style="background-color:#FFFFFF; margin-left:50px;">
 
     <img src="WebBanner2026.png" alt="Banner" width="900" height="300">
@@ -53,10 +58,6 @@
     <h2 style="font-family: calibri;"><b>Conference paper: Why instruments sound different</b></h2>
     <hr>
 
-    <!-- ========================================== -->
-    <!-- ADD STEPS 16 AND 17 DOWN HERE              -->
-    <!-- ========================================== -->
-
     <!-- Step 16: Horizontal rule and Abstract Heading -->
     <hr>
     <h3 id="Abstract">Abstract</h3>
@@ -64,7 +65,8 @@
     <!-- Step 17: Abstract Paragraph with preformatted text -->
     <p class="ex1">
     <pre>
-This paper presents a novel adaptive active learning strategy. The most accurate classification model from a heterogeneous classifier pool is selected at each learning epoch. Our goal is to achieve greater incremental improvement in accuracy, compared to using a single type of classification model throughout the process. The strategy is evaluated on benchmark data sets. We further consider an application to texture classification problems in sonar mosaic imagery and compare it with non-adaptive active learning and traditional machine learning approaches. Our results show that...We conclude that...    </pre>
+This paper presents a novel adaptive active learning strategy. The most accurate classification model from a heterogeneous classifier pool is selected at each learning epoch. Our goal is to achieve greater incremental improvement in accuracy, compared to using a single type of classification model throughout the process. The strategy is evaluated on benchmark data sets. We further consider an application to texture classification problems in sonar mosaic imagery and compare it with non-adaptive active learning and traditional machine learning approaches. Our results show that...We conclude that...
+    </pre>
     </p>
 
 </body>
