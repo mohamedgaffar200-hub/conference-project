@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>ENG0018 Computer Laboratory</title>
-    
-    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css>
-     
+    <!-- Step 12: Viewport Meta Tag -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-                     
+
+    <title>ENG0018 Computer Laboratory</title>
+
+    <!-- Step 13: Link to external W3.CSS stylesheet -->
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+
+    <!-- Step 10: Styles for tables -->
     <style>
         table {
             font-family: arial, sans-serif;
@@ -16,22 +19,29 @@
         td, th {
             border: 1px solid #dddddd;
             text-align: left;
-            padding: 8px; 
+            padding: 8px;
         }
         tr:nth-child(even) {
             background-color: #dddddd;
         }
     </style>
 
-   
+    <!-- Step 11: Style for paragraphs -->
     <style>
         p.ex1 {
             margin-left: 250px;
         }
     </style>
+
+    <!-- Step 14: Style to hide slideshows -->
+    <style>
+        .mySlides {display:none;}
+    </style>
 </head>
 
-<body>
+<!-- Step 15: Body background color and margin -->
+<body style="background-color:#FFFFFF; margin-left:50px;">
+
     <img src="WebBanner2026.png" alt="Banner" width="900" height="300">
 
     <div style="margin-left: 40px; margin-top: 20px;">
@@ -39,10 +49,23 @@
         <h2>Student URN: 6991764</h2>
     </div>
 
- 
     <hr>
     <h2 style="font-family: calibri;"><b>Conference paper: Why instruments sound different</b></h2>
     <hr>
+
+    <!-- ========================================== -->
+    <!-- ADD STEPS 16 AND 17 DOWN HERE              -->
+    <!-- ========================================== -->
+
+    <!-- Step 16: Horizontal rule and Abstract Heading -->
+    <hr>
+    <h3 id="Abstract">Abstract</h3>
+
+    <!-- Step 17: Abstract Paragraph with preformatted text -->
+    <p class="ex1">
+    <pre>
+This paper presents a novel adaptive active learning strategy. The most accurate classification model from a heterogeneous classifier pool is selected at each learning epoch. Our goal is to achieve greater incremental improvement in accuracy, compared to using a single type of classification model throughout the process. The strategy is evaluated on benchmark data sets. We further consider an application to texture classification problems in sonar mosaic imagery and compare it with non-adaptive active learning and traditional machine learning approaches. Our results show that...We conclude that...    </pre>
+    </p>
 
 </body>
 </html>
