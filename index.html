@@ -5,10 +5,10 @@
 
     <title>ENG0018 Computer Laboratory</title>
 
-    <!-- Step 13: Link to external W3.CSS stylesheet -->
+
     <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
 
-    <!-- Step 10: Styles for tables -->
+
     <style>
         table {
             font-family: arial, sans-serif;
@@ -25,19 +25,19 @@
         }
     </style>
 
-    <!-- Step 11: Style for paragraphs -->
+    
     <style>
         p.ex1 {
             margin-left: 250px;
         }
     </style>
 
-    <!-- Step 14: Style to hide slideshows -->
+  
     <style>
         .mySlides {display:none;}
     </style>
 
-    <!-- FIX: Allow text inside <pre> tags to wrap to the next line -->
+    
     <style>
         pre {
             white-space: pre-wrap;
@@ -58,7 +58,7 @@
     <h2 style="font-family: calibri;"><b>Conference paper: Why instruments sound different</b></h2>
     <hr>
 
-    <!-- Step 22 & 23: TABLE OF CONTENTS -->
+  
     <p class="ex1">Table of contents</p>
 
     <table>
@@ -81,7 +81,7 @@
 
     <br><hr><br>
 
-    <!-- Step 16 & 17: Abstract Section -->
+    
     <h3 id="Abstract">Abstract</h3>
     <p class="ex1">
     <pre>
@@ -91,7 +91,7 @@ This paper presents a novel adaptive active learning strategy. The most accurate
 
     <br><hr><br>
 
-    <!-- Step 18: Introduction Section -->
+   
     <h3 id="Introduction">Introduction</h3>
     <p class="ex1">
     <pre>
@@ -101,13 +101,13 @@ Active Learning (Angluin, 1988, Cohn et al., 1994) is a paradigm where a concept
 
     <br><hr><br>
 
-    <!-- Step 19: Analysis and discussion Heading -->
+ 
     <h3 id="Analysis and discussion">Analysis and discussion</h3>
 
-    <!-- Step 25: External Hyperlink -->
+   
     <p>Bridge deck repair durability is the subject of much recent research such as in <a href="https://www.icevirtuallibrary.com/doi/full/10.1680/jbren.21.00034">Toshihiko et al (2023).</a></p>
 
-    <!-- Step 24: Data Table -->
+ 
     <p>Table 1: Data on cost and lifespan of bridge repairs</p>
     <table>
         <tr>
@@ -156,21 +156,17 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
 
     <br><hr><br>
 
-    <!-- ========================================== -->
-    <!-- LO 3.3: TIME-STAMP FEATURE                 -->
-    <!-- ========================================== -->
-
-    <!-- Add a placeholder for the last update time -->
+ 
     <div id="last-updated">Loading last update time...</div>
 
-    <!-- Verify Button -->
+  
     <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
         Verify Last Modified Time
     </button>
 
     <script>
         async function getLastUpdatedTime() {
-            // Your details have been inserted below:
+          
             const username = 'mohamedgaffar200-hub'; 
             const repo = 'conference-project';         
             const url = `https://api.github.com/repos/${username}/${repo}/commits`;
@@ -191,7 +187,7 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
                 if (commits && commits.length > 0) {
                     const lastCommitDate = new Date(commits[0].commit.committer.date);
 
-                    // Displaying the time on load
+                 
                     document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
                 } else {
                     document.getElementById('last-updated').innerText = 'No commits found in the repository.';
@@ -202,14 +198,14 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
             }
         }
 
-        // Function to verify the last update time by re-fetching it from the API
+     
         async function verifyLastUpdatedTime() {
             document.getElementById('last-updated').innerText = 'Verifying...';
             await getLastUpdatedTime();
             alert('Last modified time has been successfully verified from GitHub API.');
         }
 
-        // Initial load to display the time on page load
+     
         window.onload = getLastUpdatedTime;
     </script>
 
