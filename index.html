@@ -88,7 +88,6 @@
     
 The essay explores how why different instruments sound different when playing the exact same note by exploring the physics of sound and using Fourier analysis to decompose a complex sound wave into readable frequency spectra. By comparing the spectra of a piano and a guitar we can see how the unique distribution of amplitudes defines an instruments timbre    </pre>
      </pre>
-    </p>
     <br><hr><br>
 
    
@@ -98,7 +97,6 @@ The essay explores how why different instruments sound different when playing th
 Play a single note on the Trumpet and play the same note on a Violin, both notes have the same pitch and fundamental frequency yet you would be able to tell which instrument was used to play the notes, if the frequency is the same for the two instruments, then what makes the sound of the note identifiable? The answer lies in timbre. Timbre is the property that separates one sound source from the other even when the frequency and the loudness are the same. The goal from this essay is to demonstrate how timbre is determined by the harmonic of a sound. How Fourier analysis is used to decompose a complex soundwave into its frequency component    </pre>
     </pre>
     
-</p>
 
 
     <br><hr><br>
@@ -150,12 +148,11 @@ here in figure 2 after the note in figure 1 was broken down using fourir analysi
         <br><hr><br>
 
   <h3>Analysis</h3>
-    <p class="ex1" id="Analysis_InText">
-    <pre>
+    <p class="ex1"></p>
+    <pre id="Analysis_InText">
 Now to understand why a guitar and a piano playing the same note sound different, we must compare their frequency spectra. The following figure will show graph with the frequencies involved in the composition of the notes and their proportions. We can spot spikes at the same frequencies for both the piano and the guitar. Figure 3 provides a direct comparison of the Fourier spectra for a piano and an acoustic guitar playing the same note (A4 at 440Hz). As expected, both instruments show spikes at identical frequencies: 440Hz, 880Hz, 1320Hz, and so on however the crucial difference is the relative amplitudes of these frequencies. In the piano the fundamental frequency is much more dominant while the other frequencies a relative steep drop off in amplitude. On the contrary the guitar spectrum shows a stronger presence of the frequencies of the second and third harmonics which are almost as loud as the fundamental frequency.
               
     </pre>
-    </p>
     
      <div style="display: flex; justify-content: center; gap: 20px; margin: 20px 0;">
       <div style="text-align: center;">
@@ -172,11 +169,10 @@ Now to understand why a guitar and a piano playing the same note sound different
         </div>
     </div>
     
-    <p class="ex1" id="Analysis_InText_2">
-    <pre>
+    <p class="ex1"></p>
+    <pre id="Analysis_InText_2">
 This visual difference provided by the aid of mathematical methods is the reason why a piano and a guitar sound distinct when playing the same note. It is the unique distribution of the amplitude of frequencies that the human ear and brain interpret as timbre.
     </pre>
-    </p>
 
     <br><hr><br>
         
@@ -252,9 +248,9 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
         function displayTotalWordCount() {
             const AbstractCount = displayWordCount("Abstract_InText");
             const IntroductionCount = displayWordCount("Introduction_InText");
-const AnalysisCount1 = displayWordCount("Analysis_InText");
+            const AnalysisCount1 = displayWordCount("Analysis_InText");
             const AnalysisCount2 = displayWordCount("Analysis_InText_2");
-const AnalysisCount = AnalysisCount1 + AnalysisCount2;
+            const AnalysisCount = AnalysisCount1 + AnalysisCount2;
 
             const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount;
             document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
