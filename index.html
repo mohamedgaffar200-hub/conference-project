@@ -154,7 +154,6 @@ here in figure 2 after the note in figure 1 was broken down using fourir analysi
     <pre>
 Now to understand why a guitar and a piano playing the same note sound different, we must compare their frequency spectra. The following figure will show graph with the frequencies involved in the composition of the notes and their proportions. We can spot spikes at the same frequencies for both the piano and the guitar. Figure 3 provides a direct comparison of the Fourier spectra for a piano and an acoustic guitar playing the same note (A4 at 440Hz). As expected, both instruments show spikes at identical frequencies: 440Hz, 880Hz, 1320Hz, and so on however the crucial difference is the relative amplitudes of these frequencies. In the piano the fundamental frequency is much more dominant while the other frequencies a relative steep drop off in amplitude. On the contrary the guitar spectrum shows a stronger presence of the frequencies of the second and third harmonics which are almost as loud as the fundamental frequency.
               
-This visual difference provided by the aid of mathematical methods is the reason why a piano and a guitar sound distinct when playing the same note. It is the unique distribution of the amplitude of frequencies that the human ear and brain interpret as timbre.
     </pre>
     </p>
     
@@ -172,6 +171,12 @@ This visual difference provided by the aid of mathematical methods is the reason
             </p>
         </div>
     </div>
+    
+    <p class="ex1" id="Analysis_InText_2">
+    <pre>
+This visual difference provided by the aid of mathematical methods is the reason why a piano and a guitar sound distinct when playing the same note. It is the unique distribution of the amplitude of frequencies that the human ear and brain interpret as timbre.
+    </pre>
+    </p>
 
     <br><hr><br>
         
@@ -247,7 +252,10 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
         function displayTotalWordCount() {
             const AbstractCount = displayWordCount("Abstract_InText");
             const IntroductionCount = displayWordCount("Introduction_InText");
-            const AnalysisCount = displayWordCount("Analysis_InText");
+const AnalysisCount1 = displayWordCount("Analysis_InText");
+            const AnalysisCount2 = displayWordCount("Analysis_InText_2");
+const AnalysisCount = AnalysisCount1 + AnalysisCount2;
+
             const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount;
             document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
         }
