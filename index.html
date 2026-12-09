@@ -105,8 +105,8 @@ Play a single note on the Trumpet and play the same note on a Violin, both notes
     <h3 id="Discussion">Discussion</h3>
     
     <h4>1.The Physics of Sound and Timbre</h4>
-    <p class="ex1">
-        <pre>
+    <p class="ex1"></p>
+    <pre id="Physics_InText">
 A sound wave is a longitudinal mechanical wave consisting of compressions and rarefactions which propagates through physical medium such as water, air or solids. When a string on a guitar is plucked or when a key on a piano is pressed a sound wave is produced. The sound wave produced will have a frequency which determines its pitch, a high-pitched wave will have a high frequency, make and a low-pitched wave will have a low frequency. 
             
 When the same note is played by different instruments, they sound considerably different which is due to each instrument's unique tone, or timbre.
@@ -118,14 +118,15 @@ When the same note is played by different instruments, they sound considerably d
  Every overtone has its own amplitude and its relative proportion of these overtones rather than a single total amplitude that defines an instruments unique timbre. Additionally, the timbre of an instrument isn't a static snapshot it's a time evolving overtone as the note decays for example, when a guitar string is plucked the higher overtones at the start sound loud and fade quickly while the fundamental rings longer.
        
  </pre>    
-</p>
+
     <h4>2. Fourier Analysis and the Frequency Domain</h4>
-     <p class="ex1">
-        <pre>
+    <p class="ex1"></p>
+    <pre id="Fourier_InText_1">
             
 To compare the unique overtone recipes of different instruments we need a tool that can break down complex wave forms into simpler individual components and there is no better tool than Fourier analysis.
             
 To understand how Fourier analysis works we must first understand how sound is represented mathematically when an instrument is played and the sound waves of it are recorded to be plotted against time a complex waveform is produced that shows for every point in time the corresponding pressure, or amplitude, in physics we call this a function of time.
+    </pre>
 
             
      <div style="text-align: center; margin: 20px 0;">
@@ -134,17 +135,22 @@ To understand how Fourier analysis works we must first understand how sound is r
              <b>Figure 1:</b> Waveform of a piano note plotted against time.
               </p>
          </div>
-            
+           <p class="ex1"></p>
+    <pre id="Fourier_InText_2">
+     
 However, when we look at the waveform of a piano note in figure 1 the it's a complex shape filled with mysteries from a look at it we're able to know the volume of the note and duration of the note but we can't decipher the individual frequencies from it alone to extract the information we need we have to use Fourier analysis, with the use of Fourier analysis we're able to break down this complex shape into simple sine and cosine waves which tells us exactly the frequencies used in the composition of such note and how loud each frequency is.
+            </pre>
+
  <div style="text-align: center; margin: 20px 0;">
          <img src="frequency spectrum.webp" alt=""Frequency spectrum of a piano note" width="500">
          <p style="font-family: Arial, sans-serif; font-size: 14px; margin-top: 5px;">
              <b>Figure 2:</b>  Frequency spectrum showing the fundamental frequency and overtones of the piano note.
               </p>
          </div>
-here in figure 2 after the note in figure 1 was broken down using fourir analysis we got a graph of frequency against amplitude graph and each overtone appears as a distinct vertical spike and the position of the spike tells us the frequency while its height tells us its amplitude. Therefore, the spectrum acts as a visual map of the instrument's timbre.    
-    </pre>    
-</p> 
+        <p class="ex1"></p>
+    <pre id="Fourier_InText_3">
+Here in figure 2 after the note in figure 1 was broken down using fourier analysis we got a graph of frequency against amplitude graph and each overtone appears as a distinct vertical spike and the position of the spike tells us the frequency while its height tells us its amplitude. Therefore, the spectrum acts as a visual map of the instrument's timbre.
+  </pre>    
         <br><hr><br>
 
   <h3>Analysis</h3>
@@ -251,8 +257,14 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
             const AnalysisCount1 = displayWordCount("Analysis_InText");
             const AnalysisCount2 = displayWordCount("Analysis_InText_2");
             const AnalysisCount = AnalysisCount1 + AnalysisCount2;
+            const PhysicsCount = displayWordCount("Physics_InText");
+            const FourierCount1 = displayWordCount("Fourier_InText_1");
+            const FourierCount2 = displayWordCount("Fourier_InText_2");
+            const FourierCount3 = displayWordCount("Fourier_InText_3");
+            const FourierCount = FourierCount1 + FourierCount2 + FourierCount3;
+            const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount + PhysicsCount + FourierCount;
 
-            const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount;
+
             document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
         }
         window.onload = function() {
