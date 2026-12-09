@@ -183,10 +183,10 @@ This visual difference provided by the aid of mathematical methods is the reason
     <br><hr><br>
         
     <h3 id="Conclusion">Conclusion</h3>
-         <p class="ex1">
-    <pre>
+    <p class="ex1"></p>
+    <pre id="Conclusion_InText">
         In conclusion, the reason why a piano and a guitar playing the same note sounds is because of the physics of their harmonic content, while they share the same fundamental frequency and overtones, its their unique combinations of these overtone amplitudes that define the timbre. Fourier analysis is what enables us to bridge the gap between physics and music, transforming complex waveforms into readable graphs.
-    </p>
+    </pre>
 
         
     <br><hr><br>
@@ -262,7 +262,9 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
             const FourierCount2 = displayWordCount("Fourier_InText_2");
             const FourierCount3 = displayWordCount("Fourier_InText_3");
             const FourierCount = FourierCount1 + FourierCount2 + FourierCount3;
-            const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount + PhysicsCount + FourierCount;
+            const ConclusionCount = displayWordCount("Conclusion_InText");
+
+            const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount + PhysicsCount + FourierCount + ConclusionCount;
 
 
             document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
