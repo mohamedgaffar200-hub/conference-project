@@ -195,7 +195,7 @@ Now to understand why a guitar and a piano playing the same note sound different
 This visual difference provided by the aid of mathematical methods is the reason why a piano and a guitar sound distinct when playing the same note. It is the unique distribution of the amplitude of frequencies that the human ear and brain interpret as timbre.
     </pre>
 <p style="font-family: Arial, sans-serif; font-weight: bold; margin-top: 30px;">Table 2: Comparison of Piano and Acoustic Guitar Features</p>
-        <table style="width: 100%; max-width: 800px; margin-bottom: 30px;">
+            <table id="Table2_InText" style="width: 100%; max-width: 800px; margin-bottom: 30px;">
         <tr>
             <th>Feature / Property</th>
             <th>Piano</th>
@@ -309,6 +309,7 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
             const IntroductionCount = displayWordCount("Introduction_InText");
             const AnalysisCount1 = displayWordCount("Analysis_InText");
             const AnalysisCount2 = displayWordCount("Analysis_InText_2");
+            const TableCount = displayWordCount("Table2_InText");
             const AnalysisCount = AnalysisCount1 + AnalysisCount2;
             const PhysicsCount = displayWordCount("Physics_InText");
             const FourierCount1 = displayWordCount("Fourier_InText_1");
@@ -317,8 +318,7 @@ Campbell, C, Cristianini, N and Smola, A (2000), Query learning with large margi
             const FourierCount = FourierCount1 + FourierCount2 + FourierCount3;
             const ConclusionCount = displayWordCount("Conclusion_InText");
 
-            const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount + PhysicsCount + FourierCount + ConclusionCount;
-
+const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount + TableCount + PhysicsCount + FourierCount + ConclusionCount;
 
             document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
         }
